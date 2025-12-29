@@ -1,0 +1,54 @@
+RECIPE FINDER WEBSITE - QUICK START GUIDE
+==========================================
+
+Your complete recipe website is ready!
+
+HOW TO RUN THE WEBSITE:
+-----------------------
+
+Option 1: Using npm start (RECOMMENDED - Easiest)
+1. Open Command Prompt or PowerShell
+2. Navigate to the recipe-website folder:
+   cd "C:\Users\SHEEZA\Desktop\Recipie Finder website\recipe-website"
+3. Run: npm start
+4. The website will automatically open in your browser at http://localhost:8000
+
+Note: If this is your first time, npm install has already been run for you!
+
+Option 2: Using Python
+1. Open Command Prompt or PowerShell
+2. Navigate to the recipe-website folder:
+   cd "C:\Users\SHEEZA\Desktop\Recipie Finder website\recipe-website"
+3. Run: python -m http.server 8000
+4. Open your browser and go to: http://localhost:8000
+
+Option 3: Using VS Code Live Server
+1. Install "Live Server" extension in VS Code
+2. Right-click on index.html
+3. Select "Open with Live Server"
+
+IMPORTANT:
+----------
+The website MUST be run from a web server (not by double-clicking the HTML file)
+because it needs to load the recipes.csv file, which browsers block for security.
+
+WHAT'S INCLUDED:
+---------------
+✓ Home page with featured recipes
+✓ All recipes page with search and filters
+✓ Individual recipe detail pages
+✓ About and Contact pages
+✓ Complete styling and responsive design
+✓ All recipes from your CSV file
+
+FEATURES:
+---------
+- Search recipes by name or ingredients
+- Filter by cuisine type
+- Sort by rating, name, or time
+- View complete recipe details
+- Check ingredients as you shop
+- See nutrition information
+
+Enjoy your recipe website!
+

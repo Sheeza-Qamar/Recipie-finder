@@ -1,0 +1,21 @@
+{
+  "name": "recipe-finder-website",
+  "version": "1.0.0",
+  "description": "Recipe Finder Website - Discover amazing recipes",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server . -p 8000 -o",
+    "dev": "http-server . -p 8000"
+  },
+  "keywords": [
+    "recipes",
+    "food",
+    "cooking"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
+
