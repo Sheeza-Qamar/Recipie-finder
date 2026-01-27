@@ -119,7 +119,5 @@ Edit the HTML files directly. The structure follows Bootstrap grid system.
 - Recipe images are loaded from URLs in the CSV. If images fail to load, default placeholder images are used
 - The CSV parsing handles quoted fields and multi-line values automatically
 
-## License
 
-This project uses the Delicious Master template structure. Please refer to the original template license for usage terms.
 
